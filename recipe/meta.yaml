@@ -1,5 +1,5 @@
 {% set name = "pysmspp" %}
-{% set version = "0.3.0" %}
+{% set version = "0.4.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 40ffb5bb83a90379bd791c242428cab5906564e9db202aa682e2c63fd50c1c29
+  sha256: ff6f19285a754e2dcbf89aa107f65e8aa9baf382aa9b70885aea93aec397cb07
 
 build:
   noarch: python
